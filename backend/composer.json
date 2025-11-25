@@ -1,0 +1,13 @@
+{
+    "name": "gbmail/backend",
+    "description": "Backend for GBMail",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "mongodb/mongodb": "*",
+        "phpmailer/phpmailer": "*",
+        "firebase/php-jwt": "*",
+        "google/apiclient": "*",
+        "vlucas/phpdotenv": "*"
+    }
+}
